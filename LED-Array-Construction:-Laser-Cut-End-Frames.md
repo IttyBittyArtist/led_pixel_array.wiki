@@ -1,0 +1,27 @@
+To build the LED pixel array, you will need a laser cutter that is capable of cutting through a minimum 3mm acrylic or wood pieces. We will not go over the specifics of how to operate a laser cutter - but we will talk about the files that are included in this project and what to do with them once they are cut:
+
+To construct one segment of the LED pixel array, you will need:
+- 4 pieces of 12" x 12" acrylic (we used glossy black for our build)
+- 8 M4 x 14 socket head screw caps
+- 8 M4 nuts
+- Strands of RGB LED Fairy Lights - where the lights are spaced 10CM apart
+- JST Connectors
+
+For the fairy lights, the amount you need will depend on two factors:
+1. What LED controller are you using and/or how many do you want to use? If you are using the controller with this build, you'll have 4 outputs.
+2. How long do you want your array to be? 
+- If you want the display to be 10 pixels high (~1 Meter), you'll need to use one strand of 100 lights
+- For a 20 pixel high (2 meter) array, you need to use two strands of 100 lights 
+- You could make the array as long as you like - just consider in your calculations that you won't want to put a break in the lights midway.
+
+The mechanism that holds the LED's in place "hugs" or pinches the LED's on the top or bottom, so to do the math appropriately if you have 10 LEDs in your array, you'll actually need 12 LED per column to make it happen. 
+
+x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
+  x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
+x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
+  x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
+
+x: unlit LED
+o: lit LED
+
+The reason for the ends of the array being box shaped is to allow for a 5cm spacing offset. You could build an array without this offset, but we think it looks a little nicer - the pixels look a bit more dense. 
