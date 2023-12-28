@@ -1,0 +1,1 @@
+This is where we'll talk a bit about the theory of how to send data to the array, and then how to create animations. 
