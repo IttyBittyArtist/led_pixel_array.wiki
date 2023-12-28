@@ -16,10 +16,12 @@ For the fairy lights, the amount you need will depend on two factors:
 
 The mechanism that holds the LED's in place "hugs" or pinches the LED's on the top or bottom, so to do the math appropriately if you have 10 LEDs in your array, you'll actually need 12 LED per column to make it happen. 
 
+```
 x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
   x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
 x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
   x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
+```
 
 x: unlit LED
 o: lit LED
