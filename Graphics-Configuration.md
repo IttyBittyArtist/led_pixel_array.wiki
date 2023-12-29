@@ -1,1 +1,1 @@
-This is where we'll talk a bit about the theory of how to send data to the array, and then how to create animations. 
+This is where we'll talk a bit about the theory of how to send data to the array, with some links to files we've set up that do the mapping.
