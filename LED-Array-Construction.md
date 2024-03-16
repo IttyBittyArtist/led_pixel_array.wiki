@@ -1,10 +1,14 @@
-To build the LED pixel array, you will need a laser cutter that is capable of cutting through a minimum 3mm acrylic or wood pieces. We will not go over the specifics of how to operate a laser cutter - but we will talk about the files that are included in this project and what to do with them once they are cut:
+To build the LED pixel array, you will need a laser cutter that is capable of cutting through a minimum 3mm acrylic or wood pieces. 
+
+There are files in this repo for 3mm thick material and files for 5.25 mm material. 
+
+We will not go over the specifics of how to operate a laser cutter - but we will talk about the files that are included in this project and what to do with them once they are cut:
 
 To construct one segment of the LED pixel array, you will need:
 - 4 pieces of 12" x 12" acrylic (we used glossy black for our build)
 - 8 M4 x 14 socket head screw caps
 - 8 M4 nuts
-- Strands of RGB LED Fairy Lights - where the lights are spaced 10CM apart
+- Strands of RGB LED Fairy Lights - where the lights are spaced 10CM apart  ([https://www.amazon.com/dp/B0CMZND5Q9](https://www.amazon.com/dp/B0CMZND5Q9))
 - JST Connectors
 
 For the fairy lights, the amount you need will depend on two factors:
