@@ -1,6 +1,6 @@
 To build the LED pixel array, you will need a laser cutter that is capable of cutting through a minimum 3mm acrylic or wood pieces. 
 
-There are files in this repo for 3mm thick material and files for 5.25 mm material. 
+There are files in this repo for 3mm thick material and files for 5.25 mm material. These files were designed for smaller laser cutters. In the future we plan to build and test larger files  . 
 
 We will not go over the specifics of how to operate a laser cutter - but we will talk about the files that are included in this project and what to do with them once they are cut:
 
