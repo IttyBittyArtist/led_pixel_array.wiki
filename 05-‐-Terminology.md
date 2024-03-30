@@ -2,11 +2,11 @@ We are defining the terms used for different parts of the array and project so t
 
 Physical Display Terms:
 
-**module **- a chunk or complete section of the LED display. Many modules arranged in a grid layout can comprise a display, or a display can be made up of just one module. 
+**module** - a chunk or complete section of the LED display. Many modules arranged in a grid layout can comprise a display, or a display can be made up of just one module. 
 
-**string **- an entire strand of LED lights. For our example, strands are made up of 100 lights. Multiple strings may be used in a module
+**string** - an entire strand of LED lights. For our example, strands are made up of 100 lights. Multiple strings may be used in a module
 
-**run **- a segment of LED's that are contiguous and actively used in the display. There can be several or many runs per string of LED lights.
+**run** - a segment of LED's that are contiguous and actively used in the display. There can be several or many runs per string of LED lights.
 
 **null pixel** - an LED that is not included in a run of lights. For the pixel array, these are pixels that are between runs or at the end of a strand. They take up channels in the DMX output, but they aren't part of the actual display. 
 
