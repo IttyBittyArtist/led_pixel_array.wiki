@@ -1,1 +1,0 @@
-This is where we'll talk a bit about the theory of how to send data to the array, with some links to files we've set up that do the mapping.

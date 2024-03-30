@@ -1,0 +1,1 @@
+Here is where we will discuss how to map the array. We will use TouchDesigner, as the free version is more than sufficient for pixel array content.
