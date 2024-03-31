@@ -37,21 +37,24 @@ The first thing you will need to do is laser cut the parts in the repo. You will
 
 For the fairy lights, the amount you need will depend on two factors:
 1. What LED controller are you using and/or how many do you want to use? If you are using the controller with this build, you'll have 4 outputs.
-2. How long do you want your array to be? 
+2. How many modules do you want in your array? We recommend creating as many as possible, but you have to make sure your controller has enough outputs. 
+3. How long do you want your array to be? Here's our recommendation to get started:
 - If you want the display to be 10 pixels high (~1 Meter), you'll need to use one strand of 100 lights
-- For a 20 pixel high (2 meter) array, you need to use two strands of 100 lights 
-- You could make the array as long as you like - just consider in your calculations that you won't want to put a break in the lights midway.
+- We'll assume a 4 module array for your first version, where the modules are arranged 2 x 2
+
+
+# Calculating how many LED's for different heights
 
 The mechanism that holds the LED's in place "hugs" or pinches the LED's on the top or bottom, so to do the math appropriately if you have 10 LEDs in your array, you'll actually need 12 LED per column to make it happen. 
 
 ```
-x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
-  x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
-x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x
-  x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
+x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x|
+ |x|----o-----o-----o-----o-----o-----o-----o-----o-----o-----o-|-|x
+
 ```
 
 x: unlit LED
 o: lit LED
+|: edge of the box
 
-The reason for the ends of the array being box shaped is to allow for a 5cm spacing offset. You could build an array without this offset, but we think it looks a little nicer - the pixels look a bit more dense. 
+The box's thickness is 5cm + the thickness of the box. This is to allow for a 5cm spacing offset. You could design an array without an offset, but we think it looks a little nicer this way - the pixels look a bit more dense. 
