@@ -53,8 +53,8 @@ x|-|-o-----o-----o-----o-----o-----o-----o-----o-----o-----o----|x|
 
 ```
 
-x: unlit LED
-o: lit LED
-|: edge of the box
+* x: unlit LED
+* o: lit LED
+* |: edge of the box
 
 The box's thickness is 5cm + the thickness of the box. This is to allow for a 5cm spacing offset. You could design an array without an offset, but we think it looks a little nicer this way - the pixels look a bit more dense. 
