@@ -32,11 +32,11 @@ There are many different types of LED Controllers and many types of DMX controll
 ### Suggestions
 
 * WLED Based Controllers with Ethernet
-  * Wasatch Pixels
-  * QuinnLED
-* DMXking LeDMX Pro Max
-* AlphaPix / FalconController / other "Christmas Light Nerd" controllers
-* Advatek PixLite
+  * [Wasatch Pixels](https://wasatchpixels.com/)
+  * [QuinLED](https://quinled.info/)
+* [DMXking LeDMX Max](https://dmxking.com/led-pixel-control/ledmx4-max)
+* [AlphaPix](https://www.holidaycoro.com/Flex-Expansion-System-Boards-s/2096.htm) / [FalconController](https://pixelcontroller.com) / other "Christmas Light Nerd" controllers
+* [Advatek PixLite](https://www.advateklighting.com/)
 
 
 
