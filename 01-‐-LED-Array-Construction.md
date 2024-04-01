@@ -10,8 +10,16 @@ To construct one segment of the LED pixel array, you will need:
 * 4 pieces of 12" x 12" acrylic (we used glossy black for our build). Use whatever acrylic you can afford, but for a good quality result you should use cast acrylic.
 * 16 M4 x 14 socket head screw caps
 * 16 M4 nuts
-* Strands of RGB LED Pebble/Fairy Lights - where the lights are spaced 10CM apart  ([https://www.amazon.com/dp/B0CMZND5Q9](https://www.amazon.com/dp/B0CMZND5Q9))
-* 3-strand JST Connectors (one for each strand of fairy lights)
+* LED Controller
+* DC Power Supply
+* Strands of Addressable RGB LED Pebble/Fairy Lights - where the lights are spaced 10CM apart
+  * Usually are WS2812 or labelled as WS2811
+  * Come in 12VDC and 5VDC variants
+  * Can be acquired from places like Amazon, Alibaba/AliExpress, etc for relatively cheap...
+  * Sourcing can be DIFFICULT, See Sourcing Page for more info.
+* 3-pin JST-SM Male / Female Connectors (one pair for each strand of fairy lights)
+  * Sometimes lights will already come with these connectors attached.  Occasionally maybe a different style of connector.
+  * Often manufacturers have wired up LED strips / strands reverse from common practice - IE the input connector attached to the LED strip / strand is a Female Connector where it would usually be male in most other electrical wiring circumstances. (think about your wall plugs and extension cords - electricity comes out of the female plug in the wall and goes into the male plug on the cord)
 
 ## Assembling the boxes
 
