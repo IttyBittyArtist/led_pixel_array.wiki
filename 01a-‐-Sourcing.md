@@ -11,6 +11,14 @@ This may be the toughest to source reliably and cheaply.  There are many similar
   * 4 wires might not be correct, especially if the labels are `Red`, `Green`, `Blue` and something else denoting voltage like `VCC`, `V+`, `5V` or `12V`
 * Look to the reviews and videos of other people buying the product.  Can you see video of the LEDs lighting up different colors at the same time?  Sometimes the still photos will show a string of LEDs with many colors, but that is photoshopped and it might be that the whole string is just one color at a time - aka not addressable.
 
+### Suggestions (subject to change / be out of date)
+
+* ([https://www.amazon.com/dp/B0CMZND5Q9](https://www.amazon.com/dp/B0CMZND5Q9))
+* ([https://www.amazon.com/dp/B0CMZND5Q9](https://www.amazon.com/dp/B09B7Q1T34))
+* ([https://www.amazon.com/dp/B01DC0ITX4](https://www.amazon.com/dp/B01DC0ITX4))
+* ([https://www.amazon.com/dp/B0BXKHVM45](https://www.amazon.com/dp/B0BXKHVM45)) - (12VDC)
+
+
 
 ## Controllers
 
