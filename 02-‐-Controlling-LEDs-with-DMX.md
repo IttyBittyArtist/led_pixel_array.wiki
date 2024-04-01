@@ -11,3 +11,4 @@ Any program that can output DMX to a controller can technically control the pixe
 
 ![Alt](diagrams/PixelArray-DMXcontrol.svg)
 
+![alt](/diagrams/PixelArray-DMXcontrol.svg)
