@@ -9,6 +9,6 @@ Any program that can output DMX to a controller can technically control the pixe
 
 ## Wiring
 
-![Alt](diagrams/PixelArray-DMXcontrol.svg)
+![Alt](https://github.com/IttyBittyArtist/led_pixel_array/blob/main/diagrams/PixelArray-DMXcontrol.svg)
 
 ![alt](../../diagrams/PixelArray-DMXcontrol.svg)
